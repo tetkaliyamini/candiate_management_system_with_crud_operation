@@ -1,0 +1,6 @@
+name,email,experienceYears,skills,location,status
+John Doe,john.doe@example.com,5,"React, Node.js, TypeScript",New York,applied
+Jane Smith,jane.smith@example.com,3,"Python, Django, PostgreSQL",San Francisco,interviewed
+Bob Johnson,bob.johnson@example.com,7,"Java, Spring Boot, Kubernetes",Chicago,placed
+Alice Williams,alice.williams@example.com,2,"Vue.js, JavaScript, CSS",Austin,rejected
+Charlie Brown,charlie.brown@example.com,4,"C#, ASP.NET, SQL Server",Seattle,applied
